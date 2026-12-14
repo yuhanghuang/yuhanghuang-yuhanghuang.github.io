@@ -1,6 +1,96 @@
 {
-  "updatedAt": "2026-12-12T09:04:44+08:00",
+  "updatedAt": "2026-12-14T09:04:42+08:00",
   "items": [
+    {
+      "id": 832,
+      "title": "SoK: Where Input Enters — Client-Side Anti-Automation When AI Agents Drive Unmodified Browsers",
+      "url": "https://tomabel.ee/disclosures/why-vlms-break-client-side-anti-fraud/",
+      "source": "Tom Abel",
+      "date": "2026-12-12",
+      "summary": "系统分析 VLM/AI Agent 驱动未修改浏览器时客户端反自动化（反欺诈）机制的失效点：从输入进入位置出发梳理检测信号与 Agent 行为的错位，对理解 Agent 流量识别与反爬对抗具有信息增量。",
+      "tags": ["LLM Agent", "浏览器安全", "SoK"]
+    },
+    {
+      "id": 833,
+      "title": "Sink-Scoped Control and Recovery for LLM Agents under Indirect Prompt Injection",
+      "url": "https://arxiv.org/abs/2612.15592",
+      "source": "arXiv",
+      "date": "2026-12-10",
+      "summary": "提出 sink-scoped 溯源感知 minting 运行时：校验携带权限的工具参数，并经可信引用解析或候选状态匹配恢复被拒绝的合法取值，无需外部评判 LLM；ScopeBench 上在提供可信映射时实现 100% 干净/受攻击效用且无不安全执行（SAC 2027 录用）。",
+      "tags": ["提示注入", "LLM Agent", "运行时防护"]
+    },
+    {
+      "id": 834,
+      "title": "What the DOM Forgets: Provenance, Relevance, and Browser-Agent Security",
+      "url": "https://arxiv.org/abs/2612.15715",
+      "source": "arXiv",
+      "date": "2026-12-10",
+      "summary": "提出 ProvDOM：在浏览器执行运行时记录每个页面元素的创建/编辑来源，并按任务相关性过滤内容，防御“In-Page State Forgery”（第三方脚本改写任务相关内容）；WebArena-Verified 四类攻击中把成功率从 72.7–96.4% 降至最高 10.5%，良性任务成功率保持 79.2%。",
+      "tags": ["浏览器 Agent", "提示注入", "溯源"]
+    },
+    {
+      "id": 835,
+      "title": "Showing Its Hand: Gradient Inversion Attacks Against Vision-Language-Action Models",
+      "url": "https://arxiv.org/abs/2612.15873",
+      "source": "arXiv",
+      "date": "2026-12-10",
+      "summary": "首个针对 VLA 策略的梯度反演系统研究：联邦微调下“只回传梯度”并不安全，动作通路攻击逐层读取少数训练层、求解客户端秘密随机性，可逐段还原工厂/医院/家庭示范数据，甚至从噪声中推断任务类别。",
+      "tags": ["VLA", "梯度反演", "隐私泄露"]
+    },
+    {
+      "id": 836,
+      "title": "Forget Me, Forget Them: Hijacking Unlearning in Multimodal LLMs with Adversarial Images",
+      "url": "https://arxiv.org/abs/2612.15812",
+      "source": "arXiv",
+      "date": "2026-12-10",
+      "summary": "揭示多模态遗忘（unlearning）新攻击面：在遗忘请求的良性图像上加精心构造扰动，可在通过服务商校验的同时擦除与请求无关的知识；对 Qwen3-VL-8B/Gemma-3-12B 灰盒额外删除攻击者指定身份达 39%/34%，并波及其他身份 2.3–4.3 倍。",
+      "tags": ["机器遗忘", "多模态", "对抗攻击"]
+    },
+    {
+      "id": 837,
+      "title": "When Correct Access Control Over-Delivers: A Case Study on Measuring Information-Type Exposure in LLM-Based Document Retrieval",
+      "url": "https://arxiv.org/abs/2612.15633",
+      "source": "arXiv",
+      "date": "2026-12-10",
+      "summary": "量化 LLM 检索系统“文档级授权正确但信息类型越界”的过度投递：临床语料上基线门控放行的流程中 31.3% 含接收者角色禁止的信息类型，角色级与类型级校验互补，揭示文档级访问控制在 LLM 检索中的固有限度。",
+      "tags": ["访问控制", "RAG", "数据泄露"]
+    },
+    {
+      "id": 838,
+      "title": "When Logits Lie: Attacking and Defending Federated LLM Distillation",
+      "url": "https://arxiv.org/abs/2612.15974",
+      "source": "arXiv",
+      "date": "2026-12-10",
+      "summary": "针对联邦蒸馏提出 TrustDistill-Attack：恶意客户端在保持与良性提交统计相似的同时操纵 logits 推广攻击者目标 token，绕过余弦离群筛查；并给出统计筛查加 LLM 语义一致性校验的两阶段防御 TrustDistill-Guard。",
+      "tags": ["联邦学习", "数据投毒", "防御机制"]
+    },
+    {
+      "id": 839,
+      "title": "CVE-2026-148796: miniOrange Secure MCP Server WordPress 插件 CSRF",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148796",
+      "source": "NVD",
+      "date": "2026-12-13",
+      "summary": "CVSS 3.1 8.8 High。miniOrange Secure MCP Server for Claude, ChatGPT, Gemini and other AI Agents（WordPress 插件）1.5.13 之前版本存在跨站请求伪造，可被诱导以受害者身份执行未授权操作；升级 1.5.13 修复。",
+      "tags": ["CVE", "MCP", "CSRF"]
+    },
+    {
+      "id": 840,
+      "title": "CVE-2026-150741: mcp-tinybird SSE 传输缺失认证",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150741",
+      "source": "NVD",
+      "date": "2026-12-13",
+      "summary": "CVSS 4.0 5.5 Medium / 3.1 7.3 High。tinybirdco mcp-tinybird 1.0.0–1.0.3 的 src/mcp_tinybird/run_sse.py SSE 传输缺失认证，可远程未授权访问，公开利用已出现；该产品已停止维护，建议迁移。",
+      "tags": ["CVE", "MCP", "未授权访问"]
+    },
+    {
+      "id": 841,
+      "title": "CVE-2026-150769: MCPHub Better Auth 会话解析认证不当",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150769",
+      "source": "NVD",
+      "date": "2026-12-13",
+      "summary": "CVSS 4.0 5.5 Medium / 3.1 7.3 High。samanhappy MCPHub 1.3.1 及之前版本 src/services/betterAuthSession.ts 的 resolveBetterAuthUser 存在认证不当，可远程利用且公开 exploit 已发布；升级 1.3.2 修复。",
+      "tags": ["CVE", "MCP", "认证绕过"]
+    },
     {
       "id": 805,
       "title": "CrowdStrike’s OpenClaw Research Exposes the Limits of LLM Self-Enforced Security",
