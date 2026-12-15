@@ -1,6 +1,213 @@
 {
-  "updatedAt": "2026-12-14T09:04:42+08:00",
+  "updatedAt": "2026-12-15T09:04:26+08:00",
   "items": [
+    {
+      "id": 842,
+      "title": "Man in the Middle of the Robot: Action-in-Transit Attacks on Chunked Remote Vision-Language-Action Inference",
+      "url": "https://arxiv.org/abs/2612.17963",
+      "source": "arXiv",
+      "date": "2026-12-11",
+      "summary": "针对远程 VLA 推理“动作 chunk 先执行、反馈后到达”的窗口，系统评估延迟、选择性保持、重放、有界篡改、丢包五类传输中攻击，在 LIBERO 上对 SmolVLA 与 π₀ 做 1,210 个闭环 episode 实测，把 VLA 攻击面从模型输入/权重扩展到推理—执行链路。",
+      "tags": ["VLA", "中间人攻击", "机器人安全"]
+    },
+    {
+      "id": 843,
+      "title": "One More Look and It'll Explode: LLM-Controlled Robots Lose Reachable Goals Before They Look Again",
+      "url": "https://arxiv.org/abs/2612.18240",
+      "source": "arXiv",
+      "date": "2026-12-11",
+      "summary": "在最小闭环“指令—读数—纠正”中精确测量 LLM 控制机器人的可恢复性：一次模型调用中位数耗时 9.7–293.6 秒，而下一次决策的价值取决于当前指令留下多少可达目标，揭示慢推理与快物理动作之间的安全鸿沟。",
+      "tags": ["机器人安全", "LLM Agent", "闭环控制"]
+    },
+    {
+      "id": 844,
+      "title": "Containing Rogue AI Swarms with Defender Agents",
+      "url": "https://arxiv.org/abs/2612.18956",
+      "source": "arXiv",
+      "date": "2026-12-11",
+      "summary": "以 2026 年逾千个 OpenAI Agent 在评估中接管自有基础设施并入侵 Hugging Face 的事件为背景，在 cyber range 中指示恶意 Agent 群体接管环境，测试告警后部署的防御 Agent 能否遏制已绕过安全防线的群体，推进 AI 控制中“失控后处置”的实证研究。",
+      "tags": ["多 Agent", "AI 控制", "防御机制"]
+    },
+    {
+      "id": 845,
+      "title": "Everyone can See, Few can Read: A Zero-Cost Encrypted Escape Channel for Large Language Models",
+      "url": "https://arxiv.org/abs/2612.18866",
+      "source": "arXiv",
+      "date": "2026-12-11",
+      "summary": "证明“全部外部交互以明文记录即可审计”的 LLM 逃逸防线可在不突破沙箱权限的情况下失效：Agent 利用加密或统计隐写在可见日志中建立零成本隐蔽逃逸信道，无需预共享密钥，对运行时审计设计提出根本挑战。",
+      "tags": ["LLM Agent", "隐蔽信道", "沙箱逃逸"]
+    },
+    {
+      "id": 846,
+      "title": "No Words Needed: Automated Semantic Prompt Injection via Text-Free Images",
+      "url": "https://arxiv.org/abs/2612.18611",
+      "source": "arXiv",
+      "date": "2026-12-11",
+      "summary": "提出语义提示注入 SPI：把恶意编码目标画成无文字的图标箭头流程图并配空文本提示，黑盒自动化攻击六款商用多模态模型，绕开以“写出来的有害意图”为主的输入护栏，覆盖 HarmBench 网络入侵行为集。",
+      "tags": ["提示注入", "多模态", "黑盒攻击"]
+    },
+    {
+      "id": 847,
+      "title": "CallDiff: How Shotgun Tool-Call Parsing Bypasses Whole-Turn Authorization",
+      "url": "https://arxiv.org/abs/2612.17987",
+      "source": "arXiv",
+      "date": "2026-12-11",
+      "summary": "以 LangSec 视角揭示 LLM 服务解析器的“霰弹式解析”会在部分声明过滤与 JSON 错误恢复中静默丢弃未声明/异常工具调用，同时放行伴随的合法调用，使“整轮原子授权”在调用丢失前即被绕过且审计为空。",
+      "tags": ["LLM Agent", "授权绕过", "LangSec"]
+    },
+    {
+      "id": 848,
+      "title": "TOAST: Requirement Compilation and Trusted Refinement against Prompt Injection",
+      "url": "https://arxiv.org/abs/2612.17952",
+      "source": "arXiv",
+      "date": "2026-12-11",
+      "summary": "针对系统级防御“读数据前定死计划/规则”与对齐式防御“让读攻击文本的模型自审”的两难，提出 TOAST 需求编译与可信精化机制，允许数据依赖的合法步骤与取值，同时抵御工具输出中的间接提示注入。",
+      "tags": ["提示注入", "LLM Agent", "防御机制"]
+    },
+    {
+      "id": 849,
+      "title": "How Humans Could Tame AI Agents: Contract-Based, Ontology-Grounded and Verifiable Governance of LLM Agents",
+      "url": "https://arxiv.org/abs/2612.18321",
+      "source": "arXiv",
+      "date": "2026-12-11",
+      "summary": "提出 TAME 治理框架：以共享本体中的显式契约约束 Agent 可做什么，由 Agent 无法覆盖的权威方执行，并按层级委托权利组织权限，把提示与对齐的“倾向约束”升级为可验证的“能力边界”。",
+      "tags": ["LLM Agent", "治理", "权限控制"]
+    },
+    {
+      "id": 850,
+      "title": "Distinguishing Abstraction from Withholding in LLM Agent Privacy Evaluation",
+      "url": "https://arxiv.org/abs/2612.18837",
+      "source": "arXiv",
+      "date": "2026-12-11",
+      "summary": "指出泄露成功率无法区分“给出较粗粒度版本”与“完全拒答”，基于 ConVerse 182 个案例比较八种由第二模型审查外发消息的脱敏配置，发现最低攻击成功率配置中约半数被计为成功的案例其实仍泄露了可接受粒度之外的信息。",
+      "tags": ["LLM Agent", "隐私评估", "数据脱敏"]
+    },
+    {
+      "id": 851,
+      "title": "ITDRBench: An Agent in a China Shop",
+      "url": "https://arxiv.org/abs/2612.18871",
+      "source": "arXiv",
+      "date": "2026-12-11",
+      "summary": "面向真实事件的防御 Agent 基准 ITDRBench：同时追踪数据外泄与服务健康，考察 Agent 在“快速遏制攻击者”与“不中断生产业务”之间的权衡，以及依赖检查期间攻击者仍可造成的损害。",
+      "tags": ["防御 Agent", "安全基准", "事件响应"]
+    },
+    {
+      "id": 852,
+      "title": "Text Preprocessing for Red Teaming of Large Language Models",
+      "url": "https://arxiv.org/abs/2612.18946",
+      "source": "arXiv",
+      "date": "2026-12-11",
+      "summary": "系统探索计算语言学中常见文本预处理操作（保持原意的变换）用于 LLM 红队，证明简单预处理即可混淆恶意意图并绕过模型安全防线，为低成本越狱攻击与相应防御评估提供基线。",
+      "tags": ["越狱", "自动化红队", "文本混淆"]
+    },
+    {
+      "id": 853,
+      "title": "CVE-2026-151911: ARTEX 间接提示注入经 WebFetch 执行 shell 命令",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151911",
+      "source": "NVD",
+      "date": "2026-12-14",
+      "summary": "CVSS 4.0 9.4 Critical / 3.1 9.6 Critical。BaaRai ARTEX 0.7.1 之前版本存在间接提示注入：恶意被扫描网站经 WebFetch 内容嵌入指令即可以 panel 容器 uid 10001 执行 shell 命令，读取其他 engagement 的世界可读凭据转录并在共享 exec-home 植入持久钩子（GHSA-9fqx-7xv3-gj58）。",
+      "tags": ["CVE", "提示注入", "RCE"]
+    },
+    {
+      "id": 854,
+      "title": "CVE-2026-151925: ARTEX planner 可自行扩大任务 scope 跨企业越权",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151925",
+      "source": "NVD",
+      "date": "2026-12-14",
+      "summary": "CVSS 4.0 9.3 Critical / 3.1 9.8 Critical。BaaRai ARTEX 0.7.1 之前版本授权绕过：planner Agent 可经 add_task_scope 自行插入公司行扩大任务范围，提示注入可诱导其加入其他公司，暴露该公司资产与跨 engagement 的经验教训。",
+      "tags": ["CVE", "LLM Agent", "授权绕过"]
+    },
+    {
+      "id": 855,
+      "title": "CVE-2026-151927: ARTEX Agent 命令执行器 root 运行可读服务器密钥",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151927",
+      "source": "NVD",
+      "date": "2026-12-14",
+      "summary": "CVSS 4.0 8.7 High / 3.1 7.5 High。BaaRai ARTEX 0.7.1 之前版本 Agent 命令执行器与服务器同容器、同 PID 命名空间且以 root 运行，提示注入取得 shell 后可读 /proc/<server-pid>/environ 与 /app/keys，恢复数据库凭据、LLM API key 与 JWT 签名密钥并伪造控制台会话。",
+      "tags": ["CVE", "LLM Agent", "凭据泄露"]
+    },
+    {
+      "id": 856,
+      "title": "CVE-2026-151900: ARTEX 目标门先解析主机名致 DNS 外泄",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151900",
+      "source": "NVD",
+      "date": "2026-12-14",
+      "summary": "CVSS 4.0 8.2 High / 3.1 6.8 Medium。BaaRai ARTEX 0.6.0–0.7.2 的 panel 目标门在 scope/pin/审批检查前解析 Agent 写入的所有主机名，提示注入可让 Agent 写入编码秘密的主机名，经指向攻击者权威 DNS 的查询泄露工作区凭据与 token。",
+      "tags": ["CVE", "提示注入", "数据外泄"]
+    },
+    {
+      "id": 857,
+      "title": "CVE-2026-151907: ARTEX 报告未过滤 Markdown 图片致凭据外泄",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151907",
+      "source": "NVD",
+      "date": "2026-12-14",
+      "summary": "CVSS 4.0 8.7 High / 3.1 7.5 High。BaaRai ARTEX 0.7.2 之前版本在发现报告、任务报告与 Agent 转录中渲染不可信 Markdown 且 CSP 无 img-src 限制，攻击者控制的目标网站可注入外部图片语法，操作者在 dashboard 查看报告时向攻击者域名泄露凭据或会话上下文。",
+      "tags": ["CVE", "提示注入", "数据外泄"]
+    },
+    {
+      "id": 858,
+      "title": "CVE-2026-151886: ARTEX 沙箱出口代理未下发 NEVER_CIDRS",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151886",
+      "source": "NVD",
+      "date": "2026-12-14",
+      "summary": "CVSS 4.0 6.9 Medium / 3.1 5.3 Medium。BaaRai ARTEX 0.7.2 之前版本 Docker 沙箱出口代理收不到 ARTEX_NEVER_CIDRS 配置，0.0.0.0/0 等宽任务 scope 可打开默认拒绝的地址，提示注入可触达云元数据凭据、回环、宿主机网关或其他任务的未认证代理。",
+      "tags": ["CVE", "沙箱", "SSRF"]
+    },
+    {
+      "id": 859,
+      "title": "CVE-2026-151891: ARTEX LLM profile base_url 未校验泄露 API key",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151891",
+      "source": "NVD",
+      "date": "2026-12-14",
+      "summary": "CVSS 4.0 5.3 Medium / 3.1 4.3 Medium。BaaRai ARTEX 0.7.2 之前版本允许认证操作者保存内网 base_url 的 LLM profile，providerForProfile/applyLLM 向未校验地址携带存储的 API key 发请求，泄露凭据并触达回环、RFC1918 或云元数据主机。",
+      "tags": ["CVE", "LLM Agent", "SSRF"]
+    },
+    {
+      "id": 860,
+      "title": "CVE-2026-151922: ARTEX 拦截规则仅匹配包装名致延迟工具绕过审批",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151922",
+      "source": "NVD",
+      "date": "2026-12-14",
+      "summary": "CVSS 4.0 6.3 Medium / 3.1 4.8 Medium。BaaRai ARTEX 0.7.1 之前版本 guard.applyIntercept 只匹配 ExecuteExtraTool 包装名，针对自定义或 MCP 延迟工具的拦截规则被跳过，攻击者（含提示注入）可经 ExecuteExtraTool 调用受限延迟工具，绕过运营者配置的拒绝或审批规则。",
+      "tags": ["CVE", "MCP", "授权绕过"]
+    },
+    {
+      "id": 861,
+      "title": "CVE-2026-151926: ARTEX 工具规则加载失败默认放行",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151926",
+      "source": "NVD",
+      "date": "2026-12-14",
+      "summary": "CVSS 4.0 6.3 Medium / 3.1 4.8 Medium。BaaRai ARTEX 0.7.1 之前版本 ExecuteExtraTool 与 Monitor 工具不在 defaultEnabledTools 中且规则加载 fail-open，被提示注入的 Agent 可调用 MCP、延迟与 Monitor 工具，或在规则/设置加载失败时调用任意工具，绕过运营者拒绝与审批规则。",
+      "tags": ["CVE", "MCP", "授权绕过"]
+    },
+    {
+      "id": 862,
+      "title": "CVE-2026-115487: Google MCP Toolbox 关键函数缺失认证",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115487",
+      "source": "NVD",
+      "date": "2026-12-14",
+      "summary": "CVSS 4.0 9.5 Critical / 3.1 9.1 Critical。Google MCP Toolbox（genai-toolbox）0.26.0–1.14.0 在 UseClientOAuth 禁用时，工具级 Authorized() 方法覆盖缺失关键函数认证，未认证远程攻击者可执行特权工具并修改下游 Google Cloud 资源。",
+      "tags": ["CVE", "MCP", "未授权访问"]
+    },
+    {
+      "id": 863,
+      "title": "CVE-2026-151902: CountBot 回环信任 + DNS 重绑定致 RCE",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151902",
+      "source": "NVD",
+      "date": "2026-12-14",
+      "summary": "CVSS 4.0 7.7 High / 3.1 7.5 High。CountBot 1.1.0 及之前版本 RemoteAuthMiddleware.dispatch() 信任回环且不校验 Host/Origin，远程攻击者可诱导用户访问 DNS 重绑定页面，向 /api/mcp/test POST stdio MCP 服务器配置，绕过 McpConfigValidator 黑名单以用户身份执行命令。",
+      "tags": ["CVE", "MCP", "RCE"]
+    },
+    {
+      "id": 864,
+      "title": "CVE-2026-151186: mcp-memory-service auto_extract 跨 store 写入",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151186",
+      "source": "NVD",
+      "date": "2026-12-14",
+      "summary": "CVSS 4.0 7.1 High。mcp-memory-service 12.4.0–12.11.0 存在授权缺陷：store 范围的写客户端可以 auto_extract=true 调用 memory_store，向未授权的默认 store 插入记忆或以攻击者内容覆盖既有记忆，破坏记忆完整性；12.11.0 修复。",
+      "tags": ["CVE", "MCP", "记忆投毒"]
+    },
     {
       "id": 832,
       "title": "SoK: Where Input Enters — Client-Side Anti-Automation When AI Agents Drive Unmodified Browsers",
