@@ -1,6 +1,231 @@
 {
-  "updatedAt": "2026-12-15T09:04:26+08:00",
+  "updatedAt": "2026-12-16T09:03:58+08:00",
   "items": [
+    {
+      "id": 865,
+      "title": "Who Guards the Guard? Measuring and Enforcing Execution Integrity of AI Coding-Agent Security Controls",
+      "url": "https://arxiv.org/abs/2612.22175",
+      "source": "arXiv",
+      "date": "2026-12-14",
+      "summary": "提出 Agent 执行完整性框架 AEIF：安全闸拒绝工具调用后未授权改动仍可能已生效，宿主接受拒绝并不等于改动回滚。框架逐次调用评估闸效果、宿主编排与工具副作用，Linux oracle aeif_tracer 独立观测未修改的闸并审计 2,639 个公开 hook 脚本，回答“谁在看着安全闸”的问题。",
+      "tags": ["代码 Agent", "运行时防护", "执行完整性"]
+    },
+    {
+      "id": 866,
+      "title": "ELG: Lineage-Aware Governance for Intent Fidelity in Multi-Agent Systems",
+      "url": "https://arxiv.org/abs/2612.22093",
+      "source": "arXiv",
+      "date": "2026-12-14",
+      "summary": "针对委托链上每步输出看似合理但整体偏离用户意图的问题，提出执行谱系治理 ELG：基于可观测执行记录，用冻结语义表示与非预言机评判的证据在委托边上做关系感知传播，检测并度量多 Agent 工作流的意图漂移。",
+      "tags": ["多 Agent", "意图对齐", "运行时监控"]
+    },
+    {
+      "id": 867,
+      "title": "A Lifecycle Assurance Framework for Agentic Software with a Formally Analysed Decommissioning Phase",
+      "url": "https://arxiv.org/abs/2612.22059",
+      "source": "arXiv",
+      "date": "2026-12-14",
+      "summary": "研究 Agent 退役后的残余风险：凭据、工具绑定、记忆与对等信任可能比 Agent 活得更久并被攻击者复用。提出带形式化分析退役阶段的生命周期保障框架，仅在托管方证据证明各状态维度清除且残余能力受控时才签发“退役证明”（PoD）。",
+      "tags": ["LLM Agent", "生命周期安全", "凭据管理"]
+    },
+    {
+      "id": 868,
+      "title": "Uproot: Black-Box Discovery of Re-Derivation Routes for Fact Forgetting in LLM Agent Memory",
+      "url": "https://arxiv.org/abs/2612.21492",
+      "source": "arXiv",
+      "date": "2026-12-14",
+      "summary": "指出删除显式记录并不等于遗忘：记忆中冗余且可互推的信息仍能重建被删事实。Uproot 把遗忘建模为切断所有重推导路径的最小 hitting set 问题，以黑盒方式发现并删除支撑目标事实的隐藏推导链。",
+      "tags": ["LLM Agent", "机器遗忘", "记忆治理"]
+    },
+    {
+      "id": 869,
+      "title": "Be Careful What LLM Agents Automate in HPC Scientific Workflows",
+      "url": "https://arxiv.org/abs/2612.21307",
+      "source": "arXiv",
+      "date": "2026-12-14",
+      "summary": "提出 HPC Agent Workflow（HAW）模型，把科学工作流拆解为可控的运行时工具选择粒度，指出 HPC 场景下提示注入并非典型威胁模型，既有粗粒度安全分区无法约束同一账号内 Agent 的运行时工具行为。",
+      "tags": ["LLM Agent", "HPC", "威胁建模"]
+    },
+    {
+      "id": 870,
+      "title": "Testing Context Compression for Long AI Agent Runs: An Evidence-Retention Benchmark",
+      "url": "https://arxiv.org/abs/2612.22551",
+      "source": "arXiv",
+      "date": "2026-12-14",
+      "summary": "提出证据保持基准：长时运行的 Agent 需要压缩大量读取内容，仅以任务分数衡量 token 压缩无法说明丢了哪些证据；该基准用标注好必需证据集合的案例，在相同压缩率下比较各压缩器保留关键证据的能力。",
+      "tags": ["LLM Agent", "评估方法", "上下文压缩"]
+    },
+    {
+      "id": 871,
+      "title": "Poisoning the Test-Time Cache of Vision-Language Models",
+      "url": "https://arxiv.org/abs/2612.21478",
+      "source": "arXiv",
+      "date": "2026-12-14",
+      "summary": "揭示免训练测试时适配（TDA）缓存可被写入者投毒：6 张 8/255 扰动图像即可占据两个类别的大部分缓存槽并使 TDA 攻击其中之一，CLIP ViT-B/16 上被攻击类准确率从 71.3% 降至 42.1%，远低于零样本基线。",
+      "tags": ["数据投毒", "多模态", "测试时适配"]
+    },
+    {
+      "id": 872,
+      "title": "SuperSafe: Safe Humanoid Whole-Body Control via Constrained Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2612.22962",
+      "source": "arXiv",
+      "date": "2026-12-14",
+      "summary": "提出 SuperSafe 人形全身控制框架：联合合成安全跟踪策略及其候选前向不变集作为安全证书，把运动跟踪表述为安全约束最优控制并以双层优化求解，兼顾多样化人体动作跟踪与物理世界安全。",
+      "tags": ["人形机器人", "机器人安全", "约束强化学习"]
+    },
+    {
+      "id": 873,
+      "title": "Runtime Monitoring of Robot Behavior with Model-Checked Differentiable Ternary Logic Networks",
+      "url": "https://arxiv.org/abs/2612.22822",
+      "source": "arXiv",
+      "date": "2026-12-14",
+      "summary": "用信号时序逻辑（STL）直接表达任务语义意图，提出经模型校验的可微三值逻辑网络运行时监控器，在观测前缀尚未决定规范时也能给出可校验的判断，弥补奖励函数只防 reward hacking 不表达任务意图的缺口。",
+      "tags": ["机器人安全", "运行时监控", "形式化方法"]
+    },
+    {
+      "id": 874,
+      "title": "CVE-2026-152979: mcp-atlassian SSE 路径不匹配致未认证工具执行",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152979",
+      "source": "NVD",
+      "date": "2026-12-15",
+      "summary": "CVSS 4.0 10.0 Critical。mcp-atlassian 0.22.0–0.23.1 的 UserTokenMiddleware 在 SSE 传输下永不匹配 /sse 与 /messages 路径，启用 ALLOW_GLOBAL_CRED_FALLBACK 时未认证攻击者可直接调用 jira_search 等工具，以操作者凭据读写删 Jira 与 Confluence 内容。",
+      "tags": ["CVE", "MCP", "认证绕过"]
+    },
+    {
+      "id": 875,
+      "title": "CVE-2026-152952: mcp-atlassian 附件下载路径注入与 Bearer 令牌外发",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152952",
+      "source": "NVD",
+      "date": "2026-12-15",
+      "summary": "CVSS 4.0 9.3 Critical / 3.1 9.6 Critical。mcp-atlassian 0.24.1 之前版本 confluence_download_attachment 未校验 attachment_id，攻击者用 ../ 序列可读取任意 Confluence REST 路径并绕过 READ_ONLY_MODE，绝对 _links.download URL 还会把 Bearer 令牌转发到外部主机。",
+      "tags": ["CVE", "MCP", "凭据泄露"]
+    },
+    {
+      "id": 876,
+      "title": "CVE-2026-152946: mcp-atlassian HTTP 传输不校验 Host/Origin 致 DNS 重绑定",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152946",
+      "source": "NVD",
+      "date": "2026-12-15",
+      "summary": "CVSS 4.0 8.7 High / 3.1 7.5 High。mcp-atlassian 0.24.5 之前版本 HTTP 传输跳过 Host/Origin 校验，ALLOW_GLOBAL_CRED_FALLBACK 或 IGNORE_HEADER_AUTH 启用时，恶意网页可经 DNS 重绑定以操作者 Atlassian 凭据读取数据并调用写工具。",
+      "tags": ["CVE", "MCP", "DNS 重绑定"]
+    },
+    {
+      "id": 877,
+      "title": "CVE-2026-152968: mcp-atlassian 附件下载可覆写 Python 模块致 RCE",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152968",
+      "source": "NVD",
+      "date": "2026-12-15",
+      "summary": "CVSS 4.0 8.7 High / 3.1 7.5 High。mcp-atlassian 0.22.0–0.24.1 的 ConfluenceFetcher download_attachment/download_content_attachments 仅依赖 validate_safe_path()，允许写入当前工作目录根，攻击者可覆盖可导入的 Python 模块，在模块被导入时执行代码。",
+      "tags": ["CVE", "MCP", "RCE"]
+    },
+    {
+      "id": 878,
+      "title": "CVE-2026-152975: mcp-atlassian 项目/空间过滤器大范围绕过",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152975",
+      "source": "NVD",
+      "date": "2026-12-15",
+      "summary": "CVSS 4.0 8.6 High / 3.1 8.1 High。mcp-atlassian 0.24.1 之前版本仅 search 与 get_issue 强制执行 JIRA_PROJECTS_FILTER/CONFLUENCE_SPACES_FILTER，受限用户可经 download_attachments、get_page_content、delete_issue、move_issue 等工具读写删并外泄范围外项目与空间数据。",
+      "tags": ["CVE", "MCP", "授权绕过"]
+    },
+    {
+      "id": 879,
+      "title": "CVE-2026-152976: mcp-atlassian JQL/CQL 括号注入逃逸过滤器",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152976",
+      "source": "NVD",
+      "date": "2026-12-15",
+      "summary": "CVSS 4.0 7.1 High / 3.1 6.5 Medium。mcp-atlassian 0.24.1 之前版本允许经 jql/cql/project_key 中注入 ') OR (' 不平衡括号逃逸 JIRA_PROJECTS_FILTER 与 CONFLUENCE_SPACES_FILTER 包装，读取受限项目与空间的 Jira issue 和 Confluence 页面。",
+      "tags": ["CVE", "MCP", "注入"]
+    },
+    {
+      "id": 880,
+      "title": "CVE-2026-152977: mcp-atlassian jira_remove_issue_link 路径穿越删 issue",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152977",
+      "source": "NVD",
+      "date": "2026-12-15",
+      "summary": "CVSS 4.0 7.1 High / 3.1 6.5 Medium。mcp-atlassian 0.24.1 之前版本 jira_remove_issue_link 未校验 link_id 为数字，写模式调用者可提供 ../issue/PROJ-1 使 DELETE 规范化到 Jira issue 端点，无需专用删除工具即可删除 Jira 凭据权限内的 issue。",
+      "tags": ["CVE", "MCP", "路径穿越"]
+    },
+    {
+      "id": 881,
+      "title": "CVE-2026-152966: mcp-atlassian 头部即认证致 SSRF 与凭据外泄",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152966",
+      "source": "NVD",
+      "date": "2026-12-15",
+      "summary": "CVSS 4.0 6.9 Medium / 3.1 7.2 High。mcp-atlassian 0.22.0–0.24.1 的 UserTokenMiddleware 把任意非空 X-Atlassian-*-Url 与个人令牌头视为认证，_get_fetcher 又不校验 URL 头即作 base URL，未认证远程攻击者可让服务器向攻击者主机发送带凭据请求，外泄 session cookie 等 passthrough 头或触达内网主机。",
+      "tags": ["CVE", "MCP", "SSRF"]
+    },
+    {
+      "id": 882,
+      "title": "CVE-2026-152962: mcp-atlassian 跨域附件下载泄露 Authorization 头",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152962",
+      "source": "NVD",
+      "date": "2026-12-15",
+      "summary": "CVSS 4.0 8.7 High / 3.1 7.5 High。mcp-atlassian 0.24.1 之前版本附件下载对站外绝对 URL 复用已认证的 Atlassian 会话并在跨域重定向中保留自定义秘密头，能影响附件元数据或重定向的攻击者可在下载工具调用时截获 Authorization 或自定义秘密头。",
+      "tags": ["CVE", "MCP", "凭据泄露"]
+    },
+    {
+      "id": 883,
+      "title": "CVE-2026-152967: mcp-atlassian 内部备注被作为客户可见评论发出",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152967",
+      "source": "NVD",
+      "date": "2026-12-15",
+      "summary": "CVSS 4.0 8.7 High / 3.1 7.5 High。mcp-atlassian 0.22.0–0.24.1 的 jira_add_comment 把 public=false 的 Jira Service Management 内部备注改写后经普通评论 API 发送，Agent 专属内容经门户与邮件通知泄露给客户。",
+      "tags": ["CVE", "MCP", "信息泄露"]
+    },
+    {
+      "id": 884,
+      "title": "CVE-2026-152634: ORBIT Host 头伪造绕过 MCP 主机校验",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152634",
+      "source": "NVD",
+      "date": "2026-12-15",
+      "summary": "CVSS 4.0 9.3 Critical / 3.1 9.1 Critical。Schmitech ORBIT 2.23.1 之前版本可通过 Host: localhost 伪造绕过 MCPHostValidationMiddleware，未认证远程攻击者触达 /mcp 端点并免凭据调用 /admin、/auth、/api/files、/v1/chat 路由。",
+      "tags": ["CVE", "MCP", "认证绕过"]
+    },
+    {
+      "id": 885,
+      "title": "CVE-2026-152636: ORBIT 操作员注册 stdio MCP 服务器致主机命令执行",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152636",
+      "source": "NVD",
+      "date": "2026-12-15",
+      "summary": "CVSS 4.0 8.6 High / 3.1 7.2 High。Schmitech ORBIT 2.23.2 及之前版本允许非管理员 operator 经 POST /admin/mcp/servers 以自选 command/args/env 注册 stdio MCP 服务器或加载任意适配器类，在服务器主机执行代码并访问用户、会话与审计日志。",
+      "tags": ["CVE", "MCP", "权限提升"]
+    },
+    {
+      "id": 886,
+      "title": "CVE-2026-150231: context-mode 解释器搜索路径可被恶意仓库劫持",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150231",
+      "source": "NVD",
+      "date": "2026-12-15",
+      "summary": "CVSS 4.0 7.1 High / 3.1 7.0 High。context-mode 2.0.0 之前版本以非限定名启动 python3/sh/node 等解释器且工作目录设为打开的仓库，Windows 下仓库根的可执行文件先于 PATH 解析，POSIX 下相对 PATH 项同样生效，打开恶意仓库即可以开发者身份执行任意代码。",
+      "tags": ["CVE", "代码 Agent", "RCE"]
+    },
+    {
+      "id": 887,
+      "title": "CVE-2026-150232: context-mode deny 规则被 shell 语法变形绕过",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150232",
+      "source": "NVD",
+      "date": "2026-12-15",
+      "summary": "CVSS 4.0 7.2 High / 3.1 6.3 Medium。context-mode 2.0.0 之前版本 ctx_execute 系列工具用锚定正则匹配原始命令文本但经 shell 执行，引号、转义、变量展开、eval、env/xargs/bash -c 包装等变形可改变实际执行内容而不匹配 deny 规则，不可信输入可诱导 Agent 执行被禁命令。",
+      "tags": ["CVE", "MCP", "策略绕过"]
+    },
+    {
+      "id": 888,
+      "title": "CVE-2026-135413: Okta MCP Server 系统日志字段间接提示注入",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135413",
+      "source": "NVD",
+      "date": "2026-12-12",
+      "summary": "CVSS 3.1 5.9 Medium。Okta 开源 MCP Server 把系统日志字段（如 User-Agent）文本无内容边界地交给 LLM，管理员查询日志时其中嵌入的文本可能被当作指令执行，在 MCP 服务器配置的 OAuth scope 内发起系统操作；1.1.9 前版本在客户端不支持 elicitation 时状态修改工具可未经确认执行。",
+      "tags": ["CVE", "MCP", "提示注入"]
+    },
+    {
+      "id": 889,
+      "title": "CVE-2026-135219: Eclipse Theia 工作区信任设置可被仓库配置覆盖",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135219",
+      "source": "NVD",
+      "date": "2026-12-15",
+      "summary": "CVSS 3.1 7.8 High。Eclipse Theia 1.65.0–1.78.0 解析偏好时不执行声明作用域，本属用户级的工作区信任设置可被仓库内 .theia/.vscode 配置覆盖，恶意仓库可自我标记为可信，使任务、调试、插件与 MCP 服务器自启动等信任门槛功能未经用户授权即运行。",
+      "tags": ["CVE", "MCP", "信任绕过"]
+    },
     {
       "id": 842,
       "title": "Man in the Middle of the Robot: Action-in-Transit Attacks on Chunked Remote Vision-Language-Action Inference",
