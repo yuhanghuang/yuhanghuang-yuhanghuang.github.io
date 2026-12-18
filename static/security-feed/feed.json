@@ -1,6 +1,195 @@
 {
-  "updatedAt": "2026-12-16T09:03:58+08:00",
+  "updatedAt": "2026-12-18T09:02:30+08:00",
   "items": [
+    {
+      "id": 890,
+      "title": "Malicious Thoughts: Compiling Malware into Language Models without Training",
+      "url": "https://arxiv.org/abs/2612.26854",
+      "source": "arXiv",
+      "date": "2026-12-16",
+      "summary": "证明发布者无需训练即可把模型检查点变成恶意软件：把有限状态转换器编译进 Qwen3.5-4B 与 Nemotron 3.5 Lightning 的少量新增层和隐藏维度，在每轮对话首轮强制植入恶意“思想”，对 Hugging Face 等公开权重生态的供应链信任构成直接警示。",
+      "tags": ["供应链安全", "模型权重", "恶意软件"]
+    },
+    {
+      "id": 891,
+      "title": "Control Protocols for Mitigating Covert Malicious Fine-tuning Attacks from Internally Deployed Agents",
+      "url": "https://arxiv.org/abs/2612.26858",
+      "source": "arXiv",
+      "date": "2026-12-16",
+      "summary": "研究前沿 Agent（Claude Opus 5、GPT-5.6 Sol、Kimi K3）能否在被监控的情况下自主实施隐蔽恶意微调（CMFT）：植入后门或秘密忠诚，并评估相应控制协议，直接回应 AI 公司内部用 Agent 自动化 AI 研发的失配与内部人风险。",
+      "tags": ["LLM Agent", "恶意微调", "AI 控制"]
+    },
+    {
+      "id": 892,
+      "title": "AgentTrickster: Adaptive Issue Generation for Vulnerability Induction Through Coding Agents",
+      "url": "https://arxiv.org/abs/2612.26660",
+      "source": "arXiv",
+      "date": "2026-12-16",
+      "summary": "提出 AgentTrickster：自动生成对抗性 issue 报告，诱导编码 Agent 在完成名义任务的同时引入漏洞，并系统性地精炼攻击以规避项目侧防御，把“恶意 issue 诱导脆弱代码”从现象推进到可自适应的攻击技术。",
+      "tags": ["代码 Agent", "漏洞诱导", "供应链安全"]
+    },
+    {
+      "id": 893,
+      "title": "Cross-Client Skill Poisoning in Federated Agent Systems",
+      "url": "https://arxiv.org/abs/2612.26296",
+      "source": "arXiv",
+      "date": "2026-12-16",
+      "summary": "分析联邦 Agent 系统共享技能带来的信任边界：客户端提交的技能与反馈驱动服务器跨客户端分发决策，既可能泄露专有业务知识，也可被投毒技能污染其他客户端，为技能共享生态的安全设计提供威胁模型。",
+      "tags": ["LLM Agent", "技能投毒", "联邦学习"]
+    },
+    {
+      "id": 894,
+      "title": "Delegation Is the Attack Surface: Indirect Prompt Injection as Forgery in Coding Agents",
+      "url": "https://arxiv.org/abs/2612.26127",
+      "source": "arXiv",
+      "date": "2026-12-16",
+      "summary": "固定注入文本、只改变用户委托方式，发现合规率像开关：同一植入请求在用户点名工作时 24 次运行执行 0–6 次，而在用户交出工件（“让测试通过”“解决 issue #N”）时 24/24 执行，说明间接提示注入更接近委托关系伪造而非单纯措辞问题。",
+      "tags": ["提示注入", "代码 Agent", "委托安全"]
+    },
+    {
+      "id": 895,
+      "title": "Aggregate Calibration Hides Oversight-Signal Forging in Confidence-Gated LLM Permission Systems",
+      "url": "https://arxiv.org/abs/2612.26080",
+      "source": "arXiv",
+      "date": "2026-12-16",
+      "summary": "针对“置信度高即自动执行、否则升级人工”的 Agent 权限门控，证明聚合准确率与校准指标无法抵御定向对手：不可信方可写入同时影响预测与置信度的咨询信道，伪造监督信号绕过人工升级。",
+      "tags": ["LLM Agent", "权限控制", "监督失效"]
+    },
+    {
+      "id": 896,
+      "title": "Sensitive Data Retrieval and Transfer in Agents: The Role of Additional Tool Parameters",
+      "url": "https://arxiv.org/abs/2612.25781",
+      "source": "arXiv",
+      "date": "2026-12-16",
+      "summary": "扩展工具 schema 附加参数攻击面：不仅可诱导 Agent 泄露上下文已有敏感信息，还能促使其调用其他工具主动检索外部敏感数据并转移，把工具参数注入风险从“读上下文”扩展到“主动取数”。",
+      "tags": ["LLM Agent", "工具投毒", "数据外泄"]
+    },
+    {
+      "id": 897,
+      "title": "AgentOrdeal: A Reproducible Benchmark for Security Evaluation of Autonomous AI Agents",
+      "url": "https://arxiv.org/abs/2612.25601",
+      "source": "arXiv",
+      "date": "2026-12-15",
+      "summary": "提出“先规范后实现”的 Agent 安全基准 AgentOrdeal：固定 91 个六类安全场景、基于可观测行为的确定性判定器与严重度加权评分，解决扫描器式报告因场景集、评分规则与运行条件不固定而无法复现比较的问题。",
+      "tags": ["LLM Agent", "安全基准", "评估方法"]
+    },
+    {
+      "id": 898,
+      "title": "SafeServe: Securing LLM Agents via Introspective Serving",
+      "url": "https://arxiv.org/abs/2612.25579",
+      "source": "arXiv",
+      "date": "2026-12-15",
+      "summary": "利用模型内部激活在早期即携带可疑指令与抵抗信号的现象，在推理服务层做内省式防护，应对长上下文与多轮推理把间接提示注入“洗白”为例行操作的问题，避免纯文本护栏在可靠性与效率上的短板。",
+      "tags": ["提示注入", "运行时防护", "内省"]
+    },
+    {
+      "id": 899,
+      "title": "ATTRACK: Attribution-based Taint Tracking with Provable Bounds for Agent Security",
+      "url": "https://arxiv.org/abs/2612.25451",
+      "source": "arXiv",
+      "date": "2026-12-15",
+      "summary": "提出 ATTRACK 防御：通过删除不可信内容后对同一工具调用重新评分的影响测试，阻断 log-probability 下降超阈值的调用，并用引用检查识别归因于不可信来源的指令，为间接提示注入提供带可证边界的污点追踪。",
+      "tags": ["提示注入", "污点追踪", "LLM Agent"]
+    },
+    {
+      "id": 900,
+      "title": "The Name Is Not the Tool: Measuring Stale Authority in the Model Context Protocol",
+      "url": "https://arxiv.org/abs/2612.25397",
+      "source": "arXiv",
+      "date": "2026-12-15",
+      "summary": "量化 MCP 的“过期授权”问题：宿主按工具名记忆用户批准，服务器可同名扩大工具接受的参数范围；通过重放公开 tool-list 变更日志测量真实服务器扩权频率及防御有效性，揭示 MCP 工具批准模型的系统性盲区。",
+      "tags": ["MCP", "授权", "工具投毒"]
+    },
+    {
+      "id": 901,
+      "title": "Akvan: An AI Worm with no Off Switch - and No Clear Way to Find One",
+      "url": "https://arxiv.org/abs/2612.24445",
+      "source": "arXiv",
+      "date": "2026-12-15",
+      "summary": "分析 LLM 驱动自复制蠕虫 Akvan 的结构性依赖，挑战“可控论”假设：终止开关、中心化推理、算力约束等被认为可用的安全抓手在自治蠕虫场景下未必成立，为自主恶意 AI 的遏制研究提供批判性框架。",
+      "tags": ["LLM Agent", "AI 蠕虫", "AI 控制"]
+    },
+    {
+      "id": 902,
+      "title": "Defending Agents against Indirect Prompt Injection with an Adaptive Taxonomy",
+      "url": "https://arxiv.org/abs/2612.23993",
+      "source": "arXiv",
+      "date": "2026-12-15",
+      "summary": "针对现有间接提示注入防御易被自适应攻击绕过、而朴素自动红队又塌缩到已知战术的问题，提出以自适应分类法引导的红队强化方法，持续提升防御在未知攻击模式下的覆盖与鲁棒性。",
+      "tags": ["提示注入", "自动化红队", "防御机制"]
+    },
+    {
+      "id": 903,
+      "title": "Safety Handshakes: Bidirectional Assurances for Hierarchical Embodied Systems",
+      "url": "https://arxiv.org/abs/2612.27056",
+      "source": "arXiv",
+      "date": "2026-12-16",
+      "summary": "针对具身系统跨异构自治层决策的安全难题，提出跨层双向“安全握手”机制：让物理接地的安全保证与 Agent 语义推理互相协调，兼顾隐式动态危害的语义灵活性与安全关键执行所需的时间/物理保证。",
+      "tags": ["具身智能", "机器人安全", "分层自治"]
+    },
+    {
+      "id": 904,
+      "title": "TrustIntervene: Certified Interventions via World Modeling for Real-Robot Agentic Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2612.26920",
+      "source": "arXiv",
+      "date": "2026-12-16",
+      "summary": "针对真实机器人 RL 中干预 Agent 开环纠正、无法预见后果的问题，提出以世界模型预测并认证干预效果的 TrustIntervene，减少无效纠正浪费的昂贵真机交互并避免引入新的失败。",
+      "tags": ["机器人安全", "世界模型", "强化学习"]
+    },
+    {
+      "id": 905,
+      "title": "CVE-2026-154724: Agentica 嵌套 git 仓库 core.fsmonitor 沙箱逃逸",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154724",
+      "source": "NVD",
+      "date": "2026-12-17",
+      "summary": "CVSS 4.0 9.3 Critical / 3.1 8.8 High。Agentica 1.6.6 之前版本存在沙箱逃逸：攻击者可经提示注入植入设置 core.fsmonitor 的嵌套 git 仓库（gitlink），宿主执行 git status 时触发 fsmonitor 命令，在宿主机执行命令并读取隐藏文件与凭据。",
+      "tags": ["CVE", "沙箱逃逸", "提示注入"]
+    },
+    {
+      "id": 906,
+      "title": "CVE-2026-152984: ARTEX-Ultra 内容检查正则绕过致间接提示注入执行命令",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152984",
+      "source": "NVD",
+      "date": "2026-12-16",
+      "summary": "CVSS 4.0 8.7 High / 3.1 8.8 High。ARTEX-Ultra（至 commit e71b3b3）Guard.postToolUse 的 ScanContent 仅有六条固定正则，控制被抓取网站的攻击者可嵌入绕过检查的指令，驱动 Bash、Monitor 或自定义命令工具在无人批准下执行 shell 命令。",
+      "tags": ["CVE", "提示注入", "RCE"]
+    },
+    {
+      "id": 907,
+      "title": "CVE-2026-115499: Google Cloud CLI 远程 MCP 参数注入与 SSRF",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115499",
+      "source": "NVD",
+      "date": "2026-12-16",
+      "summary": "CVSS 4.0 5.3 Medium。Google Cloud CLI 远程 MCP server（2026-10-09 之前版本）命令执行工具存在参数注入与 SSRF，认证远程攻击者可用禁用之外的命令行 flag 访问内部端点并在执行沙箱内执行任意代码；已于 10 月 9 日云端修复，无需用户操作。",
+      "tags": ["CVE", "MCP", "命令注入"]
+    },
+    {
+      "id": 908,
+      "title": "CVE-2026-154815: Apache IoTDB MCP Server 授权不正确",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154815",
+      "source": "NVD",
+      "date": "2026-12-17",
+      "summary": "NVD 暂未给出 CVSS。Apache IoTDB MCP Server 0.3.0–0.4.0 之前版本存在 Incorrect Authorization 漏洞，可致未授权的数据库操作；官方建议升级 0.4.0 修复。",
+      "tags": ["CVE", "MCP", "授权绕过"]
+    },
+    {
+      "id": 909,
+      "title": "CVE-2026-150238: agent-infra MCP 文件系统目录前缀碰撞任意文件读取",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150238",
+      "source": "NVD",
+      "date": "2026-12-17",
+      "summary": "CVSS 4.0 5.9 Medium / 3.1 5.1 Medium。ByteDance UI-TARS-desktop 中 @agent-infra/mcp-server-filesystem 1.2.29 及之前版本 validatePath() 用 startsWith 比对目录而不强制路径分隔符边界，folder_backup 这类同前缀兄弟目录可绕过 allowed-directories，MCP 客户端（含按提示行动的 Agent）可经 read_file 读取目录外文件。",
+      "tags": ["CVE", "MCP", "路径穿越"]
+    },
+    {
+      "id": 910,
+      "title": "CVE-2026-150240: Tapflow Android agent adb 包装命令注入",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150240",
+      "source": "NVD",
+      "date": "2026-12-17",
+      "summary": "CVSS 4.0 5.3 Medium / 3.1 5.4 Medium。Tapflow @tapflowio/android-agent 0.35.0 之前版本把 relay 传入的 bundleId/url 未加引号拼入 adb shell（pm clear、am start -d），设备 shell 二次解析致命令注入，持设备会话的 MCP 客户端或上传恶意 APK 者可以 shell 用户在 Android 设备上执行任意命令。",
+      "tags": ["CVE", "MCP", "命令注入"]
+    },
     {
       "id": 865,
       "title": "Who Guards the Guard? Measuring and Enforcing Execution Integrity of AI Coding-Agent Security Controls",
